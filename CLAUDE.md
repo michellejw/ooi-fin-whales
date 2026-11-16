@@ -24,14 +24,21 @@ is not a rationale.
 - `notes/literature/detector-landscape.md` the detector survey behind choosing
   Whale-VAD
 
-## Status board
+## Catch-up page
 
-https://claude.ai/code/artifact/8aa1cf5a-5874-4854-ab81-0d8410403e38
+https://claude.ai/artifact/SRpDiWHgXg1BWhak5fL4xu
 
-Current state, open issues, and what is waiting on Michelle. Source is
-`~/.claude-sync/status/ooi-fin-whales-dashboard.html`; edit it and republish to
-the same url. Only the session talking to Michelle writes it, never a subagent.
-Refresh it whenever work lands.
+Where the conversation left off and what is open between Michelle and Claude.
+Source is `~/.claude-sync/status/catchup/ooi-fin-whales.html`; edit it and
+republish to the same url. Only the session talking to Michelle writes it,
+never a subagent. Rewrite it whenever something lands, so she can scan it
+instead of re-reading the conversation.
+
+It replaced a plain status board (artifact `8aa1cf5a`, source
+`ooi-fin-whales-dashboard.html`) on 2026-10-21. That board is unreachable: it
+was published from a Claude account that is no longer in use, and an artifact
+URL belongs to the publishing account rather than to the repo. Do not try to
+refresh it.
 
 ## Things that will waste your time if rediscovered
 
