@@ -88,6 +88,28 @@ refresh it.
 - Project conventions follow the Scientific Python Development Guide. What was
   adopted and what was declined is recorded in `README.md`.
 
+## Review
+
+Michelle reviews every spec and no implementation. This is the relaxed form of
+the global review-pause rule, first adopted in `pacific-indices` on 2026-09-20
+and adopted here on 2026-11-16 along with the build plan in
+`docs/superpowers/specs/2026-11-15-fetch-and-detector-design.md`.
+
+The implementer does not stop after each file. It stops and surfaces, rather
+than deciding, on any of:
+
+- an unspecified parameter value
+- a number that contradicts the constitution
+- row loss that is not accounted for
+- a defect in an input that is not already recorded
+- anything that would need a constitution amendment
+- a real choice between defensible scientific options
+- any change outside the stage's declared outputs
+
+The trade is deliberate. Reviewing fewer files means reviewing specs harder,
+because a weak acceptance check now gets implemented faithfully, possibly in
+parallel, instead of being caught later when she reads the code.
+
 ## Verification
 
 Checks here have twice passed while being structurally unable to fail:
