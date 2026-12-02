@@ -37,7 +37,7 @@ fine, Python is fine if you feel like trying.
 
 **1. Look before you calculate.** Read down the time column without working
 anything out. Then write me four or five sentences on what you think was
-happening in the water during that hour. Plain words, no jargon.
+happening in the water during that hour.
 
 **2. Find the gaps.** Work out how long passed between each note and the one
 before it. The first twenty is plenty. In Excel that is one subtraction. Put
