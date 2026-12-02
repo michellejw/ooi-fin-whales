@@ -44,8 +44,7 @@ before it. The first twenty is plenty. In Excel that is one subtraction. Put
 them in a column next to the times.
 
 **3. Write down what you notice.** Look at your column of gaps and list
-everything that catches your eye. Numbers that keep coming back, numbers that do
-not fit, anything at all.
+everything that catches your eye.
 
 **4. Plot it (or draw it).** A horizontal line for the hour, a tick mark for each note. Excel,
 Python or a sheet of graph paper, whichever gets you there fastest. You are
@@ -63,9 +62,10 @@ A wrong guess written down is worth more to me than a blank page. I want to see
 how you are thinking, and I cannot see that if you only write down what you are
 already sure of.
 
-If you get stuck on the mechanics, opening the file or getting the formula
-right, ask me and I will unstick you in two minutes. If you get stuck on what
-the numbers mean, stay stuck a while first. That part is the actual work.
+Ask me whenever you want. If it is about opening the file or getting a formula
+right, I will just tell you. If it is about what the numbers mean, I will
+probably ask what you think first, because your first guess is the thing I want
+to see.
 
 ## Where this goes
 
