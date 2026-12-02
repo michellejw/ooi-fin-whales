@@ -47,7 +47,7 @@ them in a column next to the times.
 everything that catches your eye. Numbers that keep coming back, numbers that do
 not fit, anything at all.
 
-**4. Draw it.** A horizontal line for the hour, a tick mark for each note. By
+**4. Plot it (or draw it).** A horizontal line for the hour, a tick mark for each note. By
 hand on paper is completely fine and may be better than a screen. Then look at
 your drawing and add anything you see in it that the numbers did not give you.
 
